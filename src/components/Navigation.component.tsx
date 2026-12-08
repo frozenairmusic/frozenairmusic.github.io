@@ -14,6 +14,7 @@ export default function Navigation() {
     if (path === '/') {
       return pathname === '/';
     }
+
     return pathname.startsWith(path);
   };
 

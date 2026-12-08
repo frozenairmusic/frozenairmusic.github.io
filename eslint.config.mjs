@@ -7,7 +7,10 @@ const eslintConfig = [
   {
     rules: {
       'curly': ['error', 'all'],
-      'quotes': ['error', 'single', { 'avoidEscape': true }],
+      'brace-style': ['error', '1tbs', { 'allowSingleLine': false }],
+      'padding-line-between-statements': ['error', { 'blankLine': 'always', 'prev': '*', 'next': 'return' }],
+      'no-multiple-empty-lines': ['error', { 'max': 1 }],
+      'quotes':['error', 'single', { 'avoidEscape': true }],
       '@typescript-eslint/no-explicit-any': 'error',
     },
   },

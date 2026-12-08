@@ -12,6 +12,7 @@ export default function Home() {
     };
 
     window.addEventListener('scroll', handleScroll, { passive: true });
+
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
@@ -23,6 +24,7 @@ export default function Home() {
 
   const getLetterTransform = (offset: number) => {
     const movement = Math.sin((scrollY + offset) * 0.01) * 3;
+
     return `translateY(${movement}px)`;
   };
 
@@ -32,6 +34,7 @@ export default function Home() {
     const scrollProgress = Math.max(0, Math.min(1, (scrollY - triggerPoint) / 400));
     const blur = 10 - (scrollProgress * 10);
     const opacity = 0.1 + (scrollProgress * 0.9);
+
     return {
       filter: `blur(${blur}px)`,
       opacity: opacity,
