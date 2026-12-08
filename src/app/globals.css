@@ -73,12 +73,43 @@ body {
   }
 }
 
+/* One glow layer on small screens: three are costly to redraw while the letters blur */
+@media (max-width: 767px) {
+  .logo {
+    text-shadow: 0 0 30px currentColor;
+  }
+}
+
 .logo__primary-color {
   color: var(--red-accent);
 }
 
 .logo__secondary-color {
   color: var(--green-accent);
+}
+
+/* Title decay on scroll, --decay goes from 0 to 1 per letter */
+.logo__letter {
+  display: inline-block;
+  transform: translateX(calc(var(--decay) * var(--drift)));
+  transition: transform 0.1s linear;
+}
+
+.logo__glyph {
+  display: inline-block;
+  transform: scale(calc(1 - var(--decay) * 0.35));
+  filter: grayscale(min(1, calc(var(--decay) * 1.6))) blur(calc(var(--decay) * 10px));
+  opacity: calc(1 - var(--decay));
+  transition: transform 0.1s linear, filter 0.1s linear, opacity 0.1s linear;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo__letter,
+  .logo__glyph {
+    transform: none;
+    filter: none;
+    opacity: 1;
+  }
 }
 
 .scroll-container {
@@ -103,32 +134,6 @@ body {
   }
 }
 
-@keyframes apple-fade {
-  0% {
-    opacity: 0;
-    transform: translateY(30px) scale(0.9);
-    filter: blur(10px);
-  }
-
-  15% {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-    filter: blur(0px);
-  }
-
-  85% {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-    filter: blur(0px);
-  }
-
-  100% {
-    opacity: 0;
-    transform: translateY(-30px) scale(1.1);
-    filter: blur(10px);
-  }
-}
-
 @keyframes fade-in-scroll {
   0% {
     opacity: 0;
@@ -147,14 +152,6 @@ body {
     transform: scale(1);
     filter: blur(0px);
   }
-}
-
-.scroll-animate {
-  view-timeline-name: --section;
-  view-timeline-axis: block;
-  animation: apple-fade linear both;
-  animation-timeline: --section;
-  animation-range: entry 0% exit 100%;
 }
 
 .scroll-fade-in {
