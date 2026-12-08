@@ -11,6 +11,8 @@ export default function GoogleAnalytics() {
 
   useEffect(() => {
     const consent = localStorage.getItem(CONSENT_KEY);
+    // localStorage only exists in the browser, so state is synced after mount.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setHasConsent(consent === 'true');
   }, []);
 

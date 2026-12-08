@@ -21,7 +21,7 @@ export default function NotFound() {
 
           <div className="max-w-2xl mx-auto mb-12">
             <p className="text-xl md:text-2xl leading-relaxed text-zinc-300 mb-8">
-              The frequency you're searching for has dissolved into the void. 
+              The frequency you&apos;re searching for has dissolved into the void. 
               This signal does not exist in our crystalline structure.
             </p>
           </div>

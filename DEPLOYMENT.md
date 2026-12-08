@@ -52,7 +52,7 @@ npm run build
 - **GitHub Actions**: `.github/workflows/deploy.yml`
   - Triggers on push to main branch
   - Builds and deploys automatically
-  - Includes .nojekyll and CNAME files in output
+  - Includes the CNAME file in output
 
 ## Output Structure
 

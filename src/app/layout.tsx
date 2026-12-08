@@ -1,25 +1,25 @@
-import type { Metadata } from "next";
-import { Inter } from "next/font/google";
-import "./globals.css";
-import GoogleAnalytics from "@/components/GoogleAnalytics.component";
-import Navigation from "@/components/Navigation.component";
-import { ThemeProvider } from "@/components/ThemeProvider.component";
+import type { Metadata } from 'next';
+import { Inter } from 'next/font/google';
+import './globals.css';
+import GoogleAnalytics from '@/components/GoogleAnalytics.component';
+import Navigation from '@/components/Navigation.component';
+import { ThemeProvider } from '@/components/ThemeProvider.component';
 
 const inter = Inter({
-  weight: "400",
-  subsets: ["latin"],
+  weight: '400',
+  subsets: ['latin'],
 });
 
 export const metadata: Metadata = {
-  title: "Frozen Air | Electronic Music",
-  description: "A synthesis of absolute zero. Frozen Air explores the tension between organic decay and crystalline digital structures.",
-  keywords: ["electronic music", "ambient music", "experimental music", "frozen air", "electronic audio project"],
-  authors: [{ name: "Frozen Air" }],
-  creator: "Frozen Air",
+  title: 'Frozen Air | Electronic Music',
+  description: 'A synthesis of absolute zero. Frozen Air explores the tension between organic decay and crystalline digital structures.',
+  keywords: ['electronic music', 'ambient music', 'experimental music', 'frozen air', 'electronic audio project'],
+  authors: [{ name: 'Frozen Air' }],
+  creator: 'Frozen Air',
   metadataBase: new URL('https://frozenairmusic.com'),
   openGraph: {
-    title: "Frozen Air | Electronic Music",
-    description: "A synthesis of absolute zero. Frozen Air explores the tension between organic decay and crystalline digital structures.",
+    title: 'Frozen Air | Electronic Music',
+    description: 'A synthesis of absolute zero. Frozen Air explores the tension between organic decay and crystalline digital structures.',
     url: 'https://frozenairmusic.com',
     siteName: 'Frozen Air',
     locale: 'en_US',
@@ -35,8 +35,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Frozen Air | Electronic Music",
-    description: "A synthesis of absolute zero. Electronic audio project exploring organic decay and crystalline digital structures.",
+    title: 'Frozen Air | Electronic Music',
+    description: 'A synthesis of absolute zero. Electronic audio project exploring organic decay and crystalline digital structures.',
     creator: '@frozenair',
     images: ['/og-image.jpg'],
   },
