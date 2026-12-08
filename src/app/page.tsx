@@ -1,7 +1,7 @@
 'use client';
 
-import CookieConsent from "@/components/CookieConsent.component";
-import { useEffect, useState } from "react";
+import CookieConsent from '@/components/CookieConsent.component';
+import { useEffect, useState } from 'react';
 
 export default function Home() {
   const [scrollY, setScrollY] = useState(0);
@@ -65,7 +65,7 @@ export default function Home() {
           <div className="sticky-wrapper">
             <div className="scroll-animate text-center px-4">
               <h1 className="logo text-4xl md:text-6xl font-normal mb-8">
-                F<span className="logo__secondary-color inline-block transition-transform duration-100" style={{ transform: getLetterTransform(0) }}>r</span>ozen{" "}
+                F<span className="logo__secondary-color inline-block transition-transform duration-100" style={{ transform: getLetterTransform(0) }}>r</span>ozen{' '}
                 <span className="logo__primary-color inline-block transition-transform duration-100" style={{ transform: getLetterTransform(50) }}>Ai</span>
                 <span className="logo__secondary-color inline-block transition-transform duration-100" style={{ transform: getLetterTransform(100) }}>r</span>
               </h1>
